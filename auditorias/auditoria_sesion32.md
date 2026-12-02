@@ -14,7 +14,8 @@
 *Reto:* Asignador directo de temporales a registros  
 *Describe qué problema o restricción de memoria/sintaxis identificaste al codificar a mano:*
 
-> El principal problema fue validar correctamente el nombre de cada temporal y calcular su desplazamiento de pila. También fue necesario respetar el orden de los registros y evitar índices fuera de los límites permitidos.
+> El principal problema fue validar correctamente el nombre de cada temporal y calcular su desplazamiento de pila.
+>  También fue necesario respetar el orden de los registros y evitar índices fuera de los límites permitidos.
 
 ---
 
