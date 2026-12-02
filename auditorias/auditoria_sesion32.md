@@ -37,7 +37,9 @@ Contexto: Estoy desarrollando un asignador ingenuo de registros para la materia 
 
 Rol: Actúa como un ingeniero de software especializado en sistemas y compiladores.
 
-Especificación: Implementa las funciones slot_temporal(const char *temporal) y registro_de_trabajo(int indice). Cada temporal tN debe ocupar 8 bytes y devolver el desplazamiento -8*(N+1). Los registros deben asignarse en este orden: %rax, %rbx, %r10 y %r11. Los nombres inválidos deben devolver 0 y los índices fuera del rango deben devolver "ninguno". Respeta exactamente las firmas del archivo api_sesion32.h y utiliza código seguro, sin accesos fuera de límites.
+Especificación: Implementa las funciones slot_temporal(const char *temporal) y registro_de_trabajo(int indice).
+Cada temporal tN debe ocupar 8 bytes y devolver el desplazamiento -8*(N+1).
+Los registros deben asignarse en este orden: %rax, %rbx, %r10 y %r11. Los nombres inválidos deben devolver 0 y los índices fuera del rango deben devolver "ninguno". Respeta exactamente las firmas del archivo api_sesion32.h y utiliza código seguro, sin accesos fuera de límites.
 
 Output: Proporciona únicamente código C modular, compatible con el contrato, sin función main(), y explica brevemente su complejidad.
 ```
