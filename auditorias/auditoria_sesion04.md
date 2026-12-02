@@ -137,6 +137,7 @@ int evaluar(ASTNode *n) {
 
 ## 4. Fase 3: El Auditor (Resultados del Test Harness)
 *Pruebas ejecutadas:* Árbol vacío y evaluación de nodo raíz
+Salida literal que debes obtener
 === AUDITORIA SESION 04 - Nodo binario de AST ===
 Caso                               esperado:              obtenido:              resultado
 [ 1] evaluar(nodo 42)                   esperado: 42           obtenido: 42           OK
@@ -146,9 +147,12 @@ Caso                               esperado:              obtenido:             
 [ 5] evaluar(NULL)                      esperado: -1           obtenido: -1           OK
 [ 6] evaluar(10-4)                      esperado: 6            obtenido: 6            OK
 
-* [ *] Caso base y límites superados sin *Crash*.
-* [* ] No existen accesos fuera de límites ni *Memory Leaks*.
-* [ *] La complejidad teórica coincide con la implementada.
+RESULTADO: 6/6 pruebas superadas
+TODO EN VERDE. Documenta tu auditoria en auditorias/auditoria_sesion04.md
+
+* [x] Caso base y límites superados sin *Crash*.
+* [x] No existen accesos fuera de límites ni *Memory Leaks*.
+* [x] La complejidad teórica coincide con la implementada.
 
 ### Reporte Crítico
 *¿Qué caso borde o problema omitió la IA y cómo lo solucionaste?*
